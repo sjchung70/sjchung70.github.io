@@ -1,5 +1,5 @@
 (() => {
-  const SUPABASE_AUDIO_HOST = 'lyiiafoexgsbkgrvlwjz.supabase.co';
+  const AUDIO_HOST = (() => {\n    try { return new URL(window.CSJ_AUDIO_BASE || 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio').hostname; }\n    catch { return 'lyiiafoexgsbkgrvlwjz.supabase.co'; }\n  })();
 
   function prepareAudio(audio) {
     if (!(audio instanceof HTMLAudioElement) || audio.dataset.audioPrepared === '1') return;
@@ -9,7 +9,7 @@
 
     try {
       const url = new URL(raw, window.location.href);
-      if (url.hostname !== SUPABASE_AUDIO_HOST) return;
+      if (url.hostname !== AUDIO_HOST) return;
 
       audio.dataset.audioPrepared = '1';
       audio.preload = 'metadata';
