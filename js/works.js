@@ -1,6 +1,6 @@
 (() => {
   const CORE_SCRIPT = 'js/works-core.js?v=20260902-1';
-  const AUDIO_BASE = 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio';
+  const AUDIO_BASE = window.CSJ_AUDIO_BASE || 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio';
 
   // Use the current TSV catalogue, and normalize the corrected title before
   // the catalogue core parses it. The older binary Excel file is intentionally
