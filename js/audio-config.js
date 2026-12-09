@@ -1,3 +1,3 @@
 // Central audio host configuration.
-// Change this single URL when moving recordings to another object-storage provider.
-window.CSJ_AUDIO_BASE = 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio';
+// Audio recordings are served from Cloudflare R2.
+window.CSJ_AUDIO_BASE = 'https://pub-fc2b61c252d643d18b74d420ae090e0c.r2.dev';
