@@ -1,5 +1,5 @@
 (() => {
-  const AUDIO_BASE = 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio';
+  const AUDIO_BASE = window.CSJ_AUDIO_BASE || 'https://lyiiafoexgsbkgrvlwjz.supabase.co/storage/v1/object/public/audio';
   const media = document.querySelector('#media .section-content');
   if (!media) return;
 
